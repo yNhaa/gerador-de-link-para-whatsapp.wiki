@@ -1,0 +1,1 @@
+[Gerador de link para WhatsApp](geradordelinkzapp.com)
